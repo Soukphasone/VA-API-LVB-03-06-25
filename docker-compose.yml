@@ -1,0 +1,11 @@
+services:
+  app:
+    container_name: va-server-api
+    build: .
+    ports:
+      - "9000:9000"
+    volumes:
+      - ./src:/app/src
+      - /home/soukphasone/oracle/instantclient_23_9:/opt/oracle/instantclient_23_9
+    environment:
+      - LD_LIBRARY_PATH=/opt/oracle/instantclient_23_9
